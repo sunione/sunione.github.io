@@ -96,19 +96,6 @@ International Conference Papers
 
 <div style="display: flex; align-items: flex-start; margin-bottom: 30px;">
   <div>
-    <h3 style="margin-top: 0;"> [S2] Noise-Space Reward Alignment for Few-Step Generative Models </h3>
-    <p> Woocheol Shin, Taeyoung Yun, <strong>Jiwon Sung</strong>, Hyeongyu Kang, Jeongmin Park, Jaewoo Lee, Kyuil Sim, Dohyun Kim, Yutong He, and Jinkyoo Park </p>
-    <p> Submitted to ICLR </p>
-    <p>
-      <a href="https://arxiv.org/abs/2610.21125" class="btn btn--arxiv btn--small">arXiv</a>
-      <a href="https://shin-woocheol.github.io/npo/" class="btn btn--slides btn--small">Homepage</a>
-    </p>
-  </div>
-</div>
-
-
-<div style="display: flex; align-items: flex-start; margin-bottom: 30px;">
-  <div>
     <h3 style="margin-top: 0;"> [S1] Small Models Scout Bottleneck Order for Large-Model Data Control </h3>
     <p> Seungmin Choi, <strong>Jiwon Sung</strong>, Muhammad Umer, Abhiram Rao Gorle, Guijin Son, Youngjae Yu, and John M. Cioffi </p>
     <p> Submitted to AAAI </p>
@@ -129,6 +116,19 @@ International Conference Papers
 \[PUBLISHED / ACCEPTED\]
 
 <div style="height: 20px;"></div>
+
+
+<div style="display: flex; align-items: flex-start; margin-bottom: 30px;">
+  <div>
+    <h3 style="margin-top: 0;"> [S2] Noise-Space Reward Alignment for Few-Step Generative Models </h3>
+    <p> Woocheol Shin, Taeyoung Yun, <strong>Jiwon Sung</strong>, Hyeongyu Kang, Jeongmin Park, Jaewoo Lee, Kyuil Sim, Dohyun Kim, Yutong He, and Jinkyoo Park </p>
+    <p> Accepted to ICLR </p>
+    <p>
+      <a href="https://arxiv.org/abs/2610.21125" class="btn btn--arxiv btn--small">arXiv</a>
+      <a href="https://shin-woocheol.github.io/npo/" class="btn btn--slides btn--small">Homepage</a>
+    </p>
+  </div>
+</div>
 
 
 
